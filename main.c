@@ -39,7 +39,7 @@ for (k=0;k<5;k++)
             flag=1;
             break;
         }
-    }
+    }gfdhxbfd
     if(b[c][k]<temp && flag!=1){
         temp=b[c][k];
         srctemp=k;
